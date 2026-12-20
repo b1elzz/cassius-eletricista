@@ -1,0 +1,62 @@
+/* Cássius Serviços Elétricos — tokens do design system
+   Conceito: "quadro identificado". A cor de base vem do cinza dos quadros elétricos (RAL 7035),
+   o acento do amarelo do eletroduto corrugado, e a tinta do grafite do uniforme dele. */
+
+/* Fonte: carregar no <head> com <link> (Archivo, wdth 62..125, wght 400..900). */
+
+:root {
+  /* Cor */
+  --quadro: #eceeea;        /* fundo da página: cinza de quadro, claro */
+  --quadro-2: #d6dad4;      /* superfícies secundárias, fundo de foto (RAL 7035) */
+  --quadro-linha: #b7bdb6;  /* divisórias e bordas de controle */
+  --grafite: #1d2528;       /* texto principal e seções escuras */
+  --grafite-2: #4b5558;     /* texto secundário (6,6:1 sobre --quadro) */
+  --eletroduto: #f4c20d;    /* ação principal: sempre com texto grafite por cima */
+  --eletroduto-escuro: #d9a900; /* hover/pressionado do botão principal */
+  --neutro: #245d9c;        /* links e informação (azul do condutor neutro) */
+  --terra: #2f8a4e;         /* estado "ligado/disponível" (verde do condutor terra) */
+  --branco: #fbfbf9;        /* texto sobre grafite, fundo de fita/etiqueta */
+
+  /* Tipografia — uma família, a largura faz o papel de "display" */
+  --fonte: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --largura-display: 72;    /* wdth: condensada, como placa de identificação */
+  --largura-texto: 100;
+
+  /* Escala (mobile -> desktop via clamp), razão ~1.25 */
+  --t-display: clamp(2.6rem, 1.6rem + 5vw, 5.25rem);
+  --t-h2: clamp(1.9rem, 1.4rem + 2.4vw, 3.1rem);
+  --t-h3: clamp(1.3rem, 1.15rem + 0.7vw, 1.6rem);
+  --t-corpo-g: 1.1875rem;   /* 19px: lead/intro */
+  --t-corpo: 1.0625rem;     /* 17px: texto corrido (legível no celular sem zoom) */
+  --t-apoio: 0.9375rem;     /* 15px: legendas, notas */
+  --t-etiqueta: 0.8125rem;  /* 13px: fita de identificação */
+
+  /* Espaço — base 4, saltos que dobram */
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 24px;
+  --e-6: 32px;
+  --e-7: 48px;
+  --e-8: 72px;
+  --e-9: 112px;
+  --margem: clamp(20px, 5vw, 56px);  /* margem lateral da página */
+  --largura-max: 1180px;
+  --medida: 62ch;                    /* comprimento de linha do texto */
+
+  /* Raio — hierarquia por material */
+  --r-modulo: 3px;   /* fitas e etiquetas */
+  --r-controle: 10px;/* botões, campos */
+  --r-foto: 18px;    /* fotos e blocos grandes */
+
+  /* Movimento */
+  --ease-saida: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --d-rapido: 140ms;
+  --d-medio: 260ms;
+  --d-lento: 520ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --d-rapido: 0ms; --d-medio: 0ms; --d-lento: 0ms; }
+}
