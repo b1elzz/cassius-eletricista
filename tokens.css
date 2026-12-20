@@ -46,7 +46,6 @@
   --medida: 62ch;                    /* comprimento de linha do texto */
 
   /* Raio — hierarquia por material */
-  --r-modulo: 3px;   /* fitas e etiquetas */
   --r-controle: 10px;/* botões, campos */
   --r-foto: 18px;    /* fotos e blocos grandes */
 
